@@ -1,4 +1,4 @@
-# OpenAlex Social Engeneering Analysis
+# OpenAlex Social Engineering Analysis
 
 ## Суть проекта
 
